@@ -1,0 +1,37 @@
+ body {
+            margin: 0;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 200vh;
+            gap: 40px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+            background-color: white;
+            padding: 30px;
+            border-radius: 2px;
+            box-shadow: 1px 1px 30px black;
+        }
+        input {
+            font-size: 20px;
+            padding: 1px;
+            margin-bottom: 2px;
+        }
+        label{
+            font-size: 20px;
+        }
+        input[type=submit]{
+            background-color: rgb(255, 211, 50);
+            border: 0.1px solid black;
+        }
+        input[type=submit]:hover{
+            background-color: aliceblue;
+            cursor: pointer;
+            transition-duration: .2s;
+        }
